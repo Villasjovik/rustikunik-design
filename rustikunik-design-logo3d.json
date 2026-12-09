@@ -1,0 +1,10 @@
+{
+  "svgPath": "rustikunik-design.svg",
+  "svgFilename": "rustikunik-design.svg",
+  "brandColor": "#ca8b2b",
+  "tone": "neutral",
+  "exposure": 0.4,
+  "motion": "float-spin",
+  "rotateSpeed": 0.3,
+  "source": "https://rustikunik.se/_next/static/media/RU-logga_2_1.0t7ct87pwgiwa.png"
+}
